@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <form id="form" class="form">
+        <h2>Create Account</h2>
+
+        <!-- Name -->
+        <div class="form-control">
+            <input type="text" id="name" required>
+            <label>Name</label>
+            <small>Error</small>
+        </div>
+
+        <!-- Email -->
+        <div class="form-control">
+            <input type="email" id="email" required>
+            <label>Email</label>
+            <small>Error</small>
+        </div>
+
+        <!-- Password -->
+        <div class="form-control password-field">
+            <input type="password" id="password" required>
+            <label>Password</label>
+            <span id="togglePassword">👁️</span>
+            <small>Error</small>
+
+            <!-- Strength Bar -->
+            <div class="strength">
+                <div id="strengthBar"></div>
+            </div>
+        </div>
+
+        <button type="submit">Register</button>
+
+        <p id="successMsg"></p>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+:root {
+    --bg: #f9fafb;
+    --text: #111;
+    --card: rgba(255,255,255,0.6);
+    --border: rgba(0,0,0,0.1);
+    --primary: #4f46e5;
+}
+
+/* Dark Theme */
+body.dark {
+    --bg: #121212;
+    --text: #fff;
+    --card: rgba(0,0,0,0.5);
+    --border: rgba(255,255,255,0.1);
+}
+
+/* Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: all 0.4s ease;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+
+    backdrop-filter: blur(10px);
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--primary);
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    padding: 30px;
+    border-radius: 12px;
+
+    backdrop-filter: blur(10px);
+    background: var(--card);
+    border: 1px solid var(--border);
+
+    transition: 0.3s;
+}
+
+/* Hover micro interaction */
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+/* Button */
+#themeToggle {
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    background: var(--primary);
+    color: white;
+    border-radius: 6px;
+}
+
+/* Responsive */
+@media (max-width:768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+}

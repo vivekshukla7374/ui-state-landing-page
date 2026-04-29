@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* Heading */
+.heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.about-title {
+    font-size: 40px;
+    color: #fc0585;
+    text-shadow: 0 0 8px rgba(6, 148, 161, 0.6);
+}
+
+.about-subtitle {
+    color: #555;
+    margin-top: 10px;
+}
+
+/* Card */
+.about-card {
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Layout */
+.about-row {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Image */
+.about-img-box {
+    flex: 1;
+}
+
+.about-img {
+    width: 100%;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.about-img:hover {
+    transform: scale(1.05);
+}
+
+/* Content */
+.about-content {
+    flex: 1;
+}
+
+.about-text {
+    line-height: 1.7;
+    color: #333;
+}
+
+/* Button */
+.about-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    color: white;
+    background: linear-gradient(45deg, #4facfe, #00f2fe);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(45deg, #007bff, #00c6ff);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-row {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Heading -->
+  <div class="heading">
+    <h1 class="about-title">
+      <i class="fa-regular fa-address-card"></i> About Us
+    </h1>
+    <p class="about-subtitle">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam placeat eos iusto nemo non facere eligendi debitis praesentium, nihil amet, recusandae cumque velit minima, iste corporis molestiae aspernatur voluptatum doloremque!
+    </p>
+  </div>
+
+  <!-- Section 1 -->
+  <div class="about-card">
+    <div class="about-row">
+      <div class="about-img-box">
+        <img src="images/bg3.jpg" class="about-img">
+      </div>
+
+      <div class="about-content">
+        <p class="about-text">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod voluptas dicta maiores veritatis hic ad! Incidunt doloremque quisquam corrupti quis tenetur distinctio consequatur, ut, officia quod, ab minima dolore perspiciatis.
+        </p>
+
+        <button class="about-btn">Know More</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="about-card">
+    <div class="about-row reverse">
+
+      <div class="about-img-box">
+        <img src="images/code3.jpg" class="about-img">
+      </div>
+
+      <div class="about-content">
+        <p class="about-text">
+         Lorem ipsum dolor sit, amet consectetur adipisicing elit. Autem eligendi quibusdam, aliquam aperiam minima quia voluptatum nulla odio. Ducimus voluptates architecto aliquid consequuntur, consectetur doloribus excepturi. Sapiente animi dolorum voluptate?
+        </p>
+
+        <button class="about-btn">Know More</button>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
